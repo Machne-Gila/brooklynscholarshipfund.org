@@ -11,7 +11,7 @@
 <meta property="og:title" content="Brooklyn Scholarship Fund">
 <meta property="og:description" content="Turn up to $1,700 of your federal tax into a Brooklyn scholarship.">
 <meta name="theme-color" content="#16352A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316352A'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-size='40' fill='%23F6F3EC'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='#16352A'/%3E%3Cg transform='translate%2812 10%29 scale%28.76%29'%3E%3Cpath d='M22 96 V46 A28 28 0 0 1 78 46 V96' fill='none' stroke='#F6F3EC' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M50 62 L33 56 V84 L50 90 Z' fill='#E08A63'/%3E%3Cpath d='M50 62 L67 56 V84 L50 90 Z' fill='#E08A63' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" href="fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -60,7 +60,12 @@ a { color: var(--leaf); text-underline-offset: .2em; }
 .site-header.solid { background: rgb(22 53 42 / .92); backdrop-filter: saturate(1.4) blur(10px); box-shadow: 0 1px 0 rgb(246 243 236 / .08); }
 .site-header .wrap { transition: height .3s; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 4.5rem; }
 .site-header.solid .wrap { height: 3.75rem; }
-.wordmark { font: 600 1.25rem/1 var(--serif); color: var(--paper); text-decoration: none; letter-spacing: .01em; }
+.wordmark { display: inline-flex; align-items: center; gap: .6rem; font: 600 1.25rem/1 var(--serif); color: var(--paper); text-decoration: none; letter-spacing: .01em; }
+.wordmark svg { flex: none; }
+.lockup { display: flex; align-items: center; gap: 1rem; margin-bottom: .6rem; }
+.lockup .name { font: 600 1.9rem/1 var(--serif); color: var(--paper); }
+.lockup .sub { font: 600 .72rem/1 var(--sans); letter-spacing: .22em; color: #BFE3CE; margin-top: .45rem; }
+.lockup .est { font: 600 .6rem/1 var(--sans); letter-spacing: .3em; color: #E08A63; margin-top: .4rem; }
 .site-nav { display: flex; align-items: center; gap: 1.75rem; font-size: .9rem; }
 .site-nav a:not(.btn) { color: rgb(246 243 236 / .8); text-decoration: none; }
 .site-nav a:not(.btn):hover { color: #fff; }
@@ -197,7 +202,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="#top">Brooklyn Scholarship Fund</a>
+    <a class="wordmark" href="#top"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 96 V46 A28 28 0 0 1 78 46 V96" fill="none" stroke="#F6F3EC" stroke-width="7" stroke-linecap="round"/><path d="M50 62 L33 56 V84 L50 90 Z" fill="#E08A63"/><path d="M50 62 L67 56 V84 L50 90 Z" fill="#E08A63" opacity="0.8"/></svg>Brooklyn Scholarship Fund</a>
     <nav class="site-nav" aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#scholarships">Scholarships</a>
@@ -363,6 +368,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 
 <footer class="site-footer">
   <div class="wrap">
+    <div class="lockup"><svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 96 V46 A28 28 0 0 1 78 46 V96" fill="none" stroke="#F6F3EC" stroke-width="7" stroke-linecap="round"/><path d="M50 62 L33 56 V84 L50 90 Z" fill="#E08A63"/><path d="M50 62 L67 56 V84 L50 90 Z" fill="#E08A63" opacity="0.8"/></svg><div><div class="name">Brooklyn</div><div class="sub">SCHOLARSHIP FUND</div><div class="est">EST. 2015</div></div></div>
     <p>Brooklyn Scholarship Fund Inc. is a New York not-for-profit corporation and a 501(c)(3) public charity, EIN 47-3258610, NY Charities Registration No. 51-86-65. Contributions are tax-deductible to the extent allowed by law. A gift claimed for the federal scholarship tax credit can’t also be deducted. This calculator is an illustration, not tax advice.</p>
     <p>A copy of our latest annual financial report may be obtained, upon request, from Brooklyn Scholarship Fund Inc., 1414 47th Street, Brooklyn, NY 11219, or from the New York State Attorney General’s Charities Bureau at <a href="https://www.charitiesnys.com">www.charitiesnys.com</a>. Our first annual financial report will be filed by May 15, 2027. A description of our programs is available from us on request. You may also obtain information on charitable organizations from the New York State Office of the Attorney General at www.charitiesnys.com or (212) 416-8401.</p>
     <p>© <span id="year">2026</span> Brooklyn Scholarship Fund Inc.</p>
