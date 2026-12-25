@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brooklyn Scholarship Fund</title>
-<meta name="description" content="Starting January 1, 2027, up to $1,700 you give to Brooklyn Scholarship Fund comes off your federal income tax, dollar for dollar, and becomes a scholarship for a Brooklyn student.">
+<meta name="description" content="Starting January 1, 2027, up to $1,700 you give to Brooklyn Scholarship Fund comes off your federal income tax, dollar for dollar, and becomes a scholarship for a student at a Bobov school in Boro Park or Monsey.">
 <link rel="canonical" href="https://brooklynscholarshipfund.org/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brooklynscholarshipfund.org/">
@@ -139,6 +139,10 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .facts dd { font-size: .88rem; color: rgb(246 243 236 / .8); margin-top: .5rem; }
 
 /* Scholarships */
+.schools { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.schools li::before { display: none; }
+.schools li { padding: 1.3rem 1.4rem; }
+.schools-note { margin-top: 1.4rem; max-width: 46rem; color: var(--muted); font-size: .96rem; }
 .band { background: var(--card); border-block: 1px solid var(--line); }
 .split { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .split .section-head { margin-bottom: 1.6rem; }
@@ -181,9 +185,11 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .reveal.in { opacity: 1; transform: none; }
 .no-js .reveal { opacity: 1; transform: none; }
 
+@media (max-width: 75rem) { .schools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 60rem) {
   .hero .wrap, .split { grid-template-columns: minmax(0, 1fr); }
   .steps, .cards { grid-template-columns: minmax(0, 1fr); }
+  .schools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts div:nth-child(3) { border-left: 0; }
   .facts div:nth-child(n+3) { border-top: 1px solid rgb(246 243 236 / .14); }
@@ -205,6 +211,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
     <a class="wordmark" href="#top"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 96 V46 A28 28 0 0 1 78 46 V96" fill="none" stroke="#F6F3EC" stroke-width="7" stroke-linecap="round"/><path d="M50 62 L33 56 V84 L50 90 Z" fill="#E08A63"/><path d="M50 62 L67 56 V84 L50 90 Z" fill="#E08A63" opacity="0.8"/></svg>Brooklyn Scholarship Fund</a>
     <nav class="site-nav" aria-label="Main">
       <a href="#how">How it works</a>
+      <a href="#schools">Schools</a>
       <a href="#scholarships">Scholarships</a>
       <a href="#faq">Questions</a>
       <a href="#contact">Contact</a>
@@ -219,7 +226,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
       <div>
         <p class="eyebrow">Federal scholarship tax credit · Starts 2027</p>
         <h1>Your tax dollars, turned into <span class="rotator" aria-hidden="true"><span class="on">tuition.</span><span>books.</span><span>tutoring.</span><span>scholarships.</span></span><span class="skip">scholarships.</span></h1>
-        <p class="lede">From January 1, 2027, every dollar you give us, up to $1,700 per person, comes straight off your federal income tax. We turn it into tuition help for Brooklyn families.</p>
+        <p class="lede">From January 1, 2027, every dollar you give us, up to $1,700 per person, comes straight off your federal income tax. We turn it into tuition help for families at Bobov schools in Boro Park and Monsey.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#calculator">See what you can give</a>
           <a class="btn btn-ghost" href="#scholarships">Apply for a scholarship</a>
@@ -289,6 +296,22 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
         <div><dt data-count="100" data-post="%">100%</dt><dd>Dollar for dollar off what you owe</dd></div>
         <div><dt data-count="5" data-post=" years">5 years</dt><dd>To use any credit you can’t use right away</dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section class="section" id="schools" aria-labelledby="schools-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Participating schools</p>
+        <h2 id="schools-title">Four schools, in Boro Park and Monsey.</h2>
+      </div>
+      <ul class="steps schools">
+        <li class="reveal"><span class="when">Boro Park, Brooklyn</span><h3>Bobover Yeshiva Bnei Zion</h3></li>
+        <li class="reveal"><span class="when">Boro Park, Brooklyn</span><h3>Bnos Zion of Bobov</h3></li>
+        <li class="reveal"><span class="when">Monsey, New York</span><h3>Bobover Yeshiva of Monsey</h3></li>
+        <li class="reveal"><span class="when">Monsey, New York</span><h3>Bnos Zion of Monsey</h3></li>
+      </ul>
+      <p class="schools-note reveal">When you give, you can name one of these schools as a preference or support all four. A preference is a request, not a guarantee: our scholarship committee decides every award using written criteria. You can’t name a student, and a gift can’t pay your own child’s tuition.</p>
     </div>
   </section>
 
