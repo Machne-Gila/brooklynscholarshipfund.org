@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us | Brooklyn Scholarship Fund</title>
+<meta name="description" content="Contact Brooklyn Scholarship Fund Inc. in Brooklyn, New York: email, phone and mailing address.">
+<link rel="canonical" href="https://brooklynscholarshipfund.org/contact/">
+<meta name="theme-color" content="#16352A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='#16352A'/%3E%3Cg transform='translate%2812 10%29 scale%28.76%29'%3E%3Cpath d='M22 96 V46 A28 28 0 0 1 78 46 V96' fill='none' stroke='#F6F3EC' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M50 62 L33 56 V84 L50 90 Z' fill='#E08A63'/%3E%3Cpath d='M50 62 L67 56 V84 L50 90 Z' fill='#E08A63' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Bodoni Moda"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("../fonts/bodoni-moda-latin-opsz-normal.woff2") format("woff2"); }
+@font-face { font-family: "Libre Franklin"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../fonts/libre-franklin-latin-wght-normal.woff2") format("woff2"); }
+
+:root {
+  --forest: #16352A;
+  --forest-2: #1F4A3A;
+  --leaf: #2F7A5B;
+  --mint: #DCEBE2;
+  --paper: #F6F3EC;
+  --card: #FFFFFF;
+  --ink: #15201B;
+  --muted: #5B6761;
+  --line: #E1DDD3;
+  --clay: #B5532C;
+  --serif: "Bodoni Moda", "Bodoni 72", Didot, Georgia, serif;
+  --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(21 32 27 / .06), 0 12px 32px -12px rgb(21 32 27 / .18);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, dl, dd, ol, ul, figure { margin: 0; }
+a { color: var(--leaf); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 72rem; margin-inline: auto; padding-inline: clamp(1.1rem, 4vw, 2.5rem); }
+.skip { position: absolute; left: -999px; top: .5rem; z-index: 20; background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: 8px; }
+.skip:focus { left: 1rem; }
+.eyebrow { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--leaf); }
+.btn { display: inline-flex; align-items: center; gap: .5rem; font: 600 .95rem/1 var(--sans); text-decoration: none; padding: .9rem 1.3rem; border-radius: 999px; border: 1px solid transparent; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--clay); color: #fff; box-shadow: 0 8px 20px -10px rgb(181 83 44 / .8); }
+.btn-primary:hover { background: #9C4423; }
+.btn-ghost { background: transparent; color: inherit; border-color: currentColor; }
+
+/* Scroll progress */
+.progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 30; background: linear-gradient(90deg, #9FD2B6, var(--clay)); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
+
+/* Header */
+.site-header { position: fixed; inset: 0 0 auto 0; z-index: 10; color: var(--paper); transition: background .3s, box-shadow .3s; }
+.site-header.solid { background: rgb(22 53 42 / .92); backdrop-filter: saturate(1.4) blur(10px); box-shadow: 0 1px 0 rgb(246 243 236 / .08); }
+.site-header .wrap { transition: height .3s; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 4.5rem; }
+.site-header.solid .wrap { height: 3.75rem; }
+.wordmark { display: inline-flex; align-items: center; gap: .6rem; font: 600 1.25rem/1 var(--serif); color: var(--paper); text-decoration: none; letter-spacing: .01em; }
+.wordmark svg { flex: none; }
+.lockup { display: flex; align-items: center; gap: 1rem; margin-bottom: .6rem; }
+.lockup .name { font: 600 1.9rem/1 var(--serif); color: var(--paper); }
+.lockup .sub { font: 600 .72rem/1 var(--sans); letter-spacing: .22em; color: #BFE3CE; margin-top: .45rem; }
+.lockup .est { font: 600 .6rem/1 var(--sans); letter-spacing: .3em; color: #E08A63; margin-top: .4rem; }
+.site-nav { display: flex; align-items: center; gap: 1.75rem; font-size: .9rem; }
+.site-nav a:not(.btn) { color: rgb(246 243 236 / .8); text-decoration: none; }
+.site-nav a:not(.btn):hover { color: #fff; }
+.site-nav .btn { padding: .6rem 1rem; }
+
+/* Hero */
+.hero { background: var(--forest); color: var(--paper); position: relative; overflow: hidden; }
+.hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none; }
+.hero::before { width: 46rem; height: 46rem; right: -12rem; bottom: -22rem; background: rgb(47 122 91 / .55); animation: drift 18s ease-in-out infinite alternate; }
+.hero::after { width: 26rem; height: 26rem; left: -8rem; top: -6rem; background: rgb(181 83 44 / .22); animation: drift 22s ease-in-out infinite alternate-reverse; }
+@keyframes drift { to { transform: translate(-6rem, -4rem) scale(1.12); } }
+.rotator { display: inline-grid; vertical-align: bottom; }
+.rotator span { grid-area: 1 / 1; font-style: italic; color: #BFE3CE; opacity: 0; transform: translateY(.35em); transition: opacity .5s, transform .5s; }
+.rotator span.on { opacity: 1; transform: none; }
+.no-js .rotator span:first-child { opacity: 1; transform: none; }
+.hero .wrap { position: relative; padding-top: calc(4rem + clamp(3rem, 7vw, 5.5rem)) !important; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: center; padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.hero .eyebrow { color: #9FD2B6; }
+.hero h1 { font: 500 clamp(2.5rem, 1.4rem + 3.6vw, 4.1rem)/1.03 var(--serif); letter-spacing: -.02em; margin: 1rem 0 1.4rem; text-wrap: balance; }
+.hero h1 em { font-style: italic; color: #BFE3CE; }
+.hero .lede { font-size: 1.12rem; color: rgb(246 243 236 / .85); max-width: 32em; margin-bottom: 2rem; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+.countdown { display: flex; gap: 1.6rem; margin-top: 2.6rem; padding-top: 1.6rem; border-top: 1px solid rgb(246 243 236 / .18); }
+.countdown div { display: grid; }
+.countdown b { font: 500 2rem/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.countdown span { font-size: .78rem; color: rgb(246 243 236 / .7); margin-top: .35rem; }
+
+/* Calculator */
+.calc { background: var(--card); color: var(--ink); border-radius: calc(var(--radius) + 6px); box-shadow: 0 30px 60px -25px rgb(0 0 0 / .5); padding: clamp(1.4rem, 3vw, 2rem); display: grid; gap: 1.4rem; }
+.calc h2 { font: 600 1.05rem/1.3 var(--sans); }
+.toggle { display: grid; grid-template-columns: 1fr 1fr; background: var(--paper); border-radius: 999px; padding: 4px; }
+.toggle button { font: 600 .88rem/1 var(--sans); border: 0; background: transparent; color: var(--muted); padding: .7rem .5rem; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s; }
+.toggle button[aria-pressed="true"] { background: var(--forest); color: #fff; }
+.amount-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.amount-row label { font-size: .88rem; color: var(--muted); }
+.amount-out { font: 500 2.2rem/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 999px; background: linear-gradient(var(--leaf), var(--leaf)) 0 / var(--fill, 50%) 100% no-repeat, var(--mint); cursor: pointer; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 2px solid var(--leaf); box-shadow: 0 2px 6px rgb(0 0 0 / .2); }
+input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 2px solid var(--leaf); }
+.scale { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); margin-top: .5rem; }
+.meter { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; align-items: center; }
+.ring { width: 92px; height: 92px; }
+.ring circle { fill: none; stroke-width: 10; }
+.ring .track { stroke: var(--mint); }
+.ring .bar { stroke: var(--leaf); stroke-linecap: round; transform: rotate(-90deg); transform-origin: 50% 50%; transition: stroke-dashoffset .5s cubic-bezier(.2,.8,.2,1); }
+.ring text { font: 600 17px var(--sans); fill: var(--ink); }
+.result { display: grid; gap: .55rem; padding: 1.1rem 1.2rem; background: var(--paper); border-radius: var(--radius); font-variant-numeric: tabular-nums; }
+.result div { display: flex; justify-content: space-between; gap: 1rem; font-size: .95rem; }
+.result .credit { color: var(--leaf); font-weight: 600; }
+.result .total { border-top: 1px solid var(--line); padding-top: .6rem; font-weight: 700; font-size: 1.05rem; }
+.calc .fine { font-size: .78rem; color: var(--muted); }
+.calc .btn { justify-content: center; }
+
+/* Sections */
+.section { padding-block: clamp(4rem, 9vw, 7rem); }
+.section-head { max-width: 40rem; margin-bottom: clamp(2.2rem, 5vw, 3.5rem); }
+.section-head h2 { font: 500 clamp(2rem, 1.4rem + 2vw, 2.9rem)/1.08 var(--serif); letter-spacing: -.015em; margin-top: .7rem; text-wrap: balance; }
+.section-head p { color: var(--muted); margin-top: 1rem; font-size: 1.05rem; }
+
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; counter-reset: s; }
+.steps li { background: var(--card); border: 1px solid transparent; box-shadow: 0 1px 2px rgb(21 32 27 / .05); border-radius: var(--radius); padding: 1.8rem; display: grid; gap: .6rem; align-content: start; transition: transform .25s, box-shadow .25s; }
+.steps li:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.steps li::before { counter-increment: s; content: counter(s); width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border-radius: 50%; background: var(--mint); color: var(--forest); font: 600 1.1rem/1 var(--serif); margin-bottom: .6rem; }
+.steps h3 { font-size: 1.08rem; font-weight: 600; }
+.steps p { color: var(--muted); font-size: .96rem; }
+.steps .when { font-size: .78rem; font-weight: 600; color: var(--clay); letter-spacing: .04em; text-transform: uppercase; }
+
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 1.25rem; background: var(--forest); color: var(--paper); border-radius: var(--radius); overflow: hidden; }
+.facts div { padding: 1.6rem 1.5rem; border-left: 1px solid rgb(246 243 236 / .14); }
+.facts div:first-child { border-left: 0; }
+.facts dt { font: 500 2rem/1 var(--serif); font-variant-numeric: lining-nums; color: #BFE3CE; }
+.facts dd { font-size: .88rem; color: rgb(246 243 236 / .8); margin-top: .5rem; }
+
+/* Scholarships */
+.schools { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.schools li::before { display: none; }
+.schools li { padding: 1.3rem 1.4rem; }
+.schools-note { margin-top: 1.4rem; max-width: 46rem; color: var(--muted); font-size: .96rem; }
+.band { background: var(--card); border-block: 1px solid var(--line); }
+.split { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.split .section-head { margin-bottom: 1.6rem; }
+.checklist { list-style: none; padding: 0; display: grid; gap: .9rem; }
+.checklist li { display: grid; grid-template-columns: 1.6rem 1fr; gap: .7rem; }
+.checklist li::before { content: ""; width: 1.4rem; height: 1.4rem; margin-top: .15rem; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%2316352A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 70% no-repeat; }
+.checklist strong { display: block; }
+.checklist span { color: var(--muted); font-size: .95rem; }
+.notify { background: var(--paper); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2rem); display: grid; gap: 1rem; border: 1px solid var(--line); }
+.notify h3 { font: 500 1.5rem/1.2 var(--serif); }
+.notify p { color: var(--muted); font-size: .95rem; overflow-wrap: anywhere; }
+.notify .btn { justify-self: start; }
+
+/* FAQ */
+.faq { max-width: 50rem; display: grid; gap: .75rem; }
+.faq details { background: var(--card); border: 1px solid transparent; box-shadow: 0 1px 2px rgb(21 32 27 / .05); border-radius: var(--radius); transition: box-shadow .2s; }
+.faq details[open] { box-shadow: var(--shadow); }
+.faq summary { list-style: none; cursor: pointer; padding: 1.2rem 1.4rem; font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font: 400 1.5rem/1 var(--sans); color: var(--leaf); transition: transform .25s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 1.4rem 1.3rem; color: var(--muted); }
+
+/* Contact */
+.contact { background: var(--forest); color: var(--paper); }
+.contact .section-head p { color: rgb(246 243 236 / .8); }
+.contact .eyebrow { color: #9FD2B6; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.cards a { display: grid; gap: .3rem; padding: 1.5rem; border-radius: var(--radius); background: rgb(246 243 236 / .06); border: 1px solid rgb(246 243 236 / .14); color: var(--paper); text-decoration: none; transition: background .2s, transform .2s; font-size: .92rem; overflow-wrap: anywhere; }
+.cards a:hover { background: rgb(246 243 236 / .12); transform: translateY(-2px); }
+.cards b { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #9FD2B6; }
+.address { margin-top: 2rem; color: rgb(246 243 236 / .75); font-size: .95rem; }
+
+.site-footer { background: #0F2620; color: rgb(246 243 236 / .7); font-size: .8rem; line-height: 1.65; padding-block: 2.5rem; }
+.site-footer .wrap { display: grid; gap: .8rem; }
+.site-footer p { max-width: 62em; }
+.site-footer a { color: #BFE3CE; }
+
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0s); }
+.reveal.in { opacity: 1; transform: none; }
+.no-js .reveal { opacity: 1; transform: none; }
+
+@media (max-width: 75rem) { .schools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 60rem) {
+  .hero .wrap, .split { grid-template-columns: minmax(0, 1fr); }
+  .steps, .cards { grid-template-columns: minmax(0, 1fr); }
+  .schools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts div:nth-child(3) { border-left: 0; }
+  .facts div:nth-child(n+3) { border-top: 1px solid rgb(246 243 236 / .14); }
+  .site-nav a:not(.btn) { display: none; }
+  .site-nav .btn { white-space: nowrap; padding: .55rem .9rem; font-size: .85rem; }
+  .wordmark { font-size: 1.05rem; }
+}
+</style>
+<style>
+.page-nav{background:var(--forest);color:var(--paper)}
+.page-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.page-nav .links{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.9rem}
+.page-nav .links a{color:rgb(246 243 236 / .85);text-decoration:none}
+.page-nav .links a:hover,.page-nav .links a[aria-current]{color:#fff;text-decoration:underline}
+.prose{max-width:760px}
+.prose h1{font:500 clamp(2rem,1.4rem + 2vw,2.8rem)/1.1 var(--serif);margin:.6rem 0 1.2rem}
+.prose h2{font:500 1.6rem/1.2 var(--serif);margin:2.2rem 0 .8rem}
+.prose p,.prose ul,.prose ol{margin:0 0 1rem}
+.prose li{margin-bottom:.4rem}
+.prose .lead{font-size:1.12rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="page-nav"><div class="wrap"><a class="wordmark" href="/"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 96 V46 A28 28 0 0 1 78 46 V96" fill="none" stroke="#F6F3EC" stroke-width="8" stroke-linecap="round"/><path d="M50 62 L33 56 V84 L50 90 Z" fill="#E08A63"/><path d="M50 62 L67 56 V84 L50 90 Z" fill="#E08A63" opacity="0.8"/></svg> Brooklyn Scholarship Fund</a><nav class="links" aria-label="Main"><a href="/about/">About</a><a href="/scholarships/">Scholarships</a><a href="/apply/">Apply</a><a href="/donate/">Donate</a><a href="/contact/" aria-current="page">Contact</a></nav></div></header>
+<main id="main" class="section"><div class="wrap prose">
+<p class="eyebrow">Contact</p>
+<h1>Contact us</h1>
+<p class="lead">Questions about giving, applying or our program are welcome.</p>
+<h2>Email</h2>
+<p>General questions and applications: <a href="mailto:info@brooklynscholarshipfund.org">info@brooklynscholarshipfund.org</a><br>
+Donations and donor statements: <a href="mailto:donations@brooklynscholarshipfund.org">donations@brooklynscholarshipfund.org</a></p>
+<h2>Phone</h2>
+<p><a href="tel:+19298245647">929-824-5647</a></p>
+<h2>Address</h2>
+<p>Brooklyn Scholarship Fund Inc.<br>1569 47th Street<br>Brooklyn, NY 11219</p>
+<p>Mailing address while 1569 47th Street is under construction:<br>1414 47th Street, Brooklyn, NY 11219</p>
+<p>Joel Rosenfeld, President</p>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="lockup"><svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 96 V46 A28 28 0 0 1 78 46 V96" fill="none" stroke="#F6F3EC" stroke-width="7" stroke-linecap="round"/><path d="M50 62 L33 56 V84 L50 90 Z" fill="#E08A63"/><path d="M50 62 L67 56 V84 L50 90 Z" fill="#E08A63" opacity="0.8"/></svg><div><div class="name">Brooklyn</div><div class="sub">SCHOLARSHIP FUND</div><div class="est">EST. 2015</div></div></div>
+    <p>Brooklyn Scholarship Fund Inc. is a New York not-for-profit corporation and a 501(c)(3) public charity, EIN 47-3258610, NY Charities Registration No. 51-86-65. Contributions are tax-deductible to the extent allowed by law. A gift claimed for the federal scholarship tax credit can’t also be deducted.</p>
+    <p>A copy of our latest annual financial report may be obtained, upon request, from Brooklyn Scholarship Fund Inc., 1414 47th Street, Brooklyn, NY 11219, or from the New York State Attorney General’s Charities Bureau at <a href="https://www.charitiesnys.com">www.charitiesnys.com</a>. Our first annual financial report will be filed by May 15, 2027. A description of our programs is available from us on request. You may also obtain information on charitable organizations from the New York State Office of the Attorney General at www.charitiesnys.com or (212) 416-8401.</p>
+    <p><a href="/about/">About</a> · <a href="/scholarships/">Scholarships</a> · <a href="/apply/">Apply</a> · <a href="/donate/">Donate</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy policy</a></p>
+    <p><a href="/about/">About</a> · <a href="/scholarships/">Scholarships</a> · <a href="/apply/">Apply</a> · <a href="/donate/">Donate</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy policy</a></p>
+    <p>© 2026 Brooklyn Scholarship Fund Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
