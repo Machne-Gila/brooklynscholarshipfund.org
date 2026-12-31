@@ -2,6 +2,7 @@
 
 Website for Brooklyn Scholarship Fund Inc., served by GitHub Pages at https://brooklynscholarshipfund.org.
 
-- `index.html` is the whole page (HTML and CSS, no build step).
+- Each page is a plain HTML file (`index.html`, `about/index.html` and so on). There is no build step.
+- `assets/` holds the shared styles, script and street drawing. The header and footer are repeated in every page, so change them in all seven.
 - `CNAME` holds the custom domain.
-- `fonts/` holds the self-hosted fonts (Bodoni Moda, Libre Franklin, Caveat), each under the SIL Open Font License.
+- `fonts/` holds the self-hosted fonts, each under the SIL Open Font License. The pages use Libre Franklin.
