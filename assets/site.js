@@ -15,4 +15,17 @@ $$('[data-calc]').forEach(f=>{
   range.addEventListener('input',draw);f.addEventListener('submit',e=>e.preventDefault());draw();
 });
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Counts gifts that come from our Google ads. Off while the ID is empty. Only a visitor who arrives from an ad
+// (Google adds gclid, gbraid or wbraid to the address) loads anything from Google. Google's cookie then lets the
+// give page report that a gift was made. The ID looks like AW-123456789 and must match the give app's GOOGLE_ADS_ID.
+const GOOGLE_ADS_ID='';
+if(GOOGLE_ADS_ID&&/[?&](gclid|gbraid|wbraid)=/.test(location.search)&&!navigator.globalPrivacyControl){
+  window.dataLayer=window.dataLayer||[];
+  const gtag=function(){window.dataLayer.push(arguments)};
+  gtag('consent','default',{ad_personalization:'denied',analytics_storage:'denied'});
+  gtag('js',new Date());
+  gtag('config',GOOGLE_ADS_ID,{send_page_view:false,allow_ad_personalization_signals:false,allow_enhanced_conversions:false});
+  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(GOOGLE_ADS_ID);document.head.appendChild(s);
+}
 }
