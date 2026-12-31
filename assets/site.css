@@ -55,9 +55,9 @@ input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff
 .when{color:var(--brick);font-weight:600;font-size:15px;margin-bottom:4px}.steps h3{font-size:24px;margin-bottom:8px}.steps li p:last-child{color:var(--soft)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:clamp(48px,6vw,80px)}
 .facts dt{font-size:clamp(38px,4.6vw,58px);font-weight:700;letter-spacing:-.035em;line-height:1.1;color:var(--green)}.facts dd{color:var(--soft);font-size:16px;line-height:1.45;margin-top:8px;max-width:15em}
-.towns{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,80px);margin:40px 0 32px}
+.towns{display:grid;grid-template-columns:repeat(3,1fr);gap:32px clamp(24px,4vw,56px);margin:40px 0 32px}
 .towns h3{font-size:16px;color:var(--brick);padding-bottom:12px;border-bottom:3px solid var(--green)}
-.towns li{font-size:clamp(21px,2.3vw,28px);font-weight:650;letter-spacing:-.02em;line-height:1.25;padding:20px 0;border-bottom:1px solid #C3D3CA}
+.towns li{font-size:clamp(20px,1.9vw,24px);font-weight:650;letter-spacing:-.02em;line-height:1.25;padding:20px 0;border-bottom:1px solid #C3D3CA}
 .aside{max-width:46em;color:var(--soft)}
 .two{display:grid;grid-template-columns:1.25fr .75fr;gap:40px clamp(32px,6vw,80px);align-items:end}
 .defs{margin-top:32px}.defs div{display:grid;grid-template-columns:10em 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}dt{font-weight:600}.defs dd{color:var(--soft)}
@@ -84,7 +84,7 @@ footer nav{display:grid;justify-items:start;margin-top:24px}footer nav a{color:#
 @media(max-width:1020px){.wide{display:none}#menu{display:block;order:3;margin-right:-8px}#menu summary{min-height:44px;padding:0 8px;font-size:15px;gap:8px}#menu summary::after{width:8px;height:8px;margin:-4px 0 0}#menu{border:0}
 #menu nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px clamp(20px,4vw,40px) 16px;display:grid}#menu nav a{padding:12px 0;font-size:18px;border-top:1px solid var(--line)}#menu nav a:first-child{border:0}header .wrap{gap:12px}header .btn{flex:none}#menu{flex:none}}
 a[href^='tel:']{white-space:nowrap}
-@media(max-width:800px){.hero .wrap,.calc,.two,.side,footer .wrap{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}
+@media(max-width:800px){.towns{grid-template-columns:minmax(0,1fr)}.hero .wrap,.calc,.two,.side,footer .wrap{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}
 .steps{grid-template-columns:minmax(0,1fr);margin-top:32px}.steps li{border-top:0;border-left:3px solid var(--green);padding:0 0 32px 36px;margin-left:16px}.steps li:last-child{border-color:transparent;padding-bottom:0}.steps li::before{top:-2px;left:-19px;box-shadow:0 0 0 5px #fff}}
 @media(max-width:560px){.brand{font-size:15px}header .wrap{gap:8px}header .btn{padding:0 12px;font-size:14px}#menu summary::after{display:none}.logo{width:30px;height:30px}.hero .acts .btn,.ans .btn{flex:1 1 100%}.towns,.defs div,.mails div{grid-template-columns:minmax(0,1fr)}.defs div,.mails div{gap:2px}.mails dd{font-size:16px}
 tr{display:grid;border-top:1px solid var(--line);padding:12px 0}th,td{border:0;padding:0;width:auto}.tog{display:flex}.tog button{flex:1;padding:0 8px}}
