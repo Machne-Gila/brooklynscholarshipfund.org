@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brooklyn Scholarship Fund | Need-based K-12 scholarships for New York families</title>
-<meta name="description" content="Brooklyn Scholarship Fund Inc. is a New York charity, founded in 2015, that gives need-based K-12 scholarships to students from low- and moderate-income families. From 2027, gifts qualify for the federal scholarship tax credit.">
+<meta name="description" content="Brooklyn Scholarship Fund Inc. is a New York charity, founded in 2015, that gives need-based K-12 scholarships to students from low- and moderate-income families. It has applied to take part in the federal scholarship tax credit.">
 <link rel="canonical" href="https://brooklynscholarshipfund.org/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brooklynscholarshipfund.org/">
@@ -90,7 +90,7 @@ a { color: var(--leaf); text-underline-offset: .2em; }
 .countdown { display: flex; gap: 1.6rem; margin-top: 2.6rem; padding-top: 1.6rem; border-top: 1px solid rgb(246 243 236 / .18); }
 .countdown div { display: grid; }
 .countdown b { font: 500 2rem/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
-.countdown span { font-size: .78rem; color: rgb(246 243 236 / .7); margin-top: .35rem; }
+.countdown span { font-size: .95rem; color: rgb(246 243 236 / .7); margin-top: .35rem; }
 
 /* Calculator */
 .calc { background: var(--card); color: var(--ink); border-radius: calc(var(--radius) + 6px); box-shadow: 0 30px 60px -25px rgb(0 0 0 / .5); padding: clamp(1.4rem, 3vw, 2rem); display: grid; gap: 1.4rem; }
@@ -227,16 +227,13 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
       <div>
         <p class="eyebrow">Need-based K-12 scholarships for New York families · Since 2015</p>
         <h1>Your tax dollars, turned into <span class="rotator" aria-hidden="true"><span class="on">tuition.</span><span>books.</span><span>tutoring.</span><span>scholarships.</span></span><span class="skip">scholarships.</span></h1>
-        <p class="lede">From January 1, 2027, every dollar you give us, up to $1,700 per person, comes straight off your federal income tax. We turn it into tuition help for families at Bobov schools in Boro Park and Monsey.</p>
+        <p class="lede">Once we’re on New York’s list, every dollar you give us, up to $1,700 per person, can come straight off your federal income tax. We’ll turn it into tuition help for families at Bobov schools in Boro Park and Monsey.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#calculator">See what you can give</a>
           <a class="btn btn-ghost" href="/apply/">Apply for a scholarship</a>
         </div>
-        <div class="countdown" aria-live="polite" id="countdown" hidden>
-          <div><b data-unit="days">0</b><span>days</span></div>
-          <div><b data-unit="hours">0</b><span>hours</span></div>
-          <div><b data-unit="minutes">0</b><span>minutes</span></div>
-          <div style="align-self:end"><span id="countdown-label">until the credit opens</span></div>
+        <div class="countdown" id="countdown">
+          <div><span>We’re waiting for New York’s list, due by February 16, 2027. Please don’t send a gift for the credit yet.</span></div>
         </div>
       </div>
 
@@ -277,7 +274,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
       </div>
       <ol class="steps">
         <li class="reveal">
-          <span class="when">From January 1, 2027</span>
+          <span class="when">Once we’re on New York’s list</span>
           <h3>Give in cash</h3>
           <p>By check, card or bank transfer, marked as a Section 25F contribution. Stock and other property don’t qualify.</p>
         </li>
@@ -453,20 +450,6 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
   $('calculator').addEventListener('submit', e => e.preventDefault());
   update();
 
-  // Countdown to January 1, 2027, New York time (UTC-5).
-  const start = Date.UTC(2027, 0, 1, 5);
-  const cd = $('countdown');
-  function tick() {
-    const ms = start - Date.now();
-    if (ms <= 0) { cd.hidden = false; cd.innerHTML = '<div><span>The credit is open. Gifts made now count for ' + new Date().getFullYear() + '.</span></div>'; return; }
-    cd.hidden = false;
-    const m = Math.floor(ms / 60000);
-    cd.querySelector('[data-unit=days]').textContent = Math.floor(m / 1440);
-    cd.querySelector('[data-unit=hours]').textContent = Math.floor(m / 60) % 24;
-    cd.querySelector('[data-unit=minutes]').textContent = m % 60;
-    setTimeout(tick, 30000);
-  }
-  tick();
   $('year').textContent = new Date().getFullYear();
 
   // Rotating headline word
